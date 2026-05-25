@@ -1,0 +1,12 @@
+/Users/user/Downloads/Python/.venv/bin/python /Users/user/Downloads/Python/7.3.1.py
+r1 = 1/2
+r2 = 3/5
+r1 + r2 = 11/10
+r1 * 2 = 1/1
+Десятковий дріб: 0.5
+Чисельник: 1
+Знаменник: 2
+Після зміни: 5/1
+RationalError: Знаменник не може дорівнювати нулю
+
+Process finished with exit code 0

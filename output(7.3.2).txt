@@ -1,0 +1,8 @@
+/Users/user/Downloads/Python/.venv/bin/python /Users/user/Downloads/Python/7.3.2.py
+r1 = 2/3
+r2 = 5/7
+r1 + r2 = 29/21
+r1 * 3 = 2/1
+RationalValueError: Операції дозволені лише між Rational та int
+
+Process finished with exit code 0

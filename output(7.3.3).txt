@@ -1,0 +1,5 @@
+/Users/user/Downloads/Python/.venv/bin/python /Users/user/Downloads/Python/7.3.3.py
+Список: [1/2, 5/1, 3/4]
+RationalValueError: До списку можна додавати лише Rational або int
+
+Process finished with exit code 0
